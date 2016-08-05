@@ -1,1 +1,1 @@
-`&copy`DragonDrop 2016
+&copy DragonDrop 2016
