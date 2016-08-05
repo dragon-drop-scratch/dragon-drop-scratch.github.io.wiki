@@ -1,0 +1,2 @@
+### DragonDrop Source Code Wiki Announcement
+This wiki is heavily unfinished and you will not be able to find any good information here. No progress on this wiki has been planned until a much much later date.
