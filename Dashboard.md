@@ -1,1 +1,1 @@
-# Dashboard
+# How it works
